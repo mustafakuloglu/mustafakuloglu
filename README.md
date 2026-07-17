@@ -1,27 +1,17 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/header.svg" />
-  <img src="./assets/header.svg" width="100%" alt="Mustafa Kuloğlu — Senior Android Developer at Tools for Humanity, Munich" />
-</picture>
-
-I'm a **Senior Android Developer at Tools for Humanity**, based in Munich. My work sits at the intersection of mobile architecture, product reliability, and developer tooling. My public repositories are mostly experiments and utilities; my production work lives in private enterprise codebases.
-
-I care about software that is easy to reason about, observable in production, and deliberately simpler after every change.
-
-<br />
-
-### Practice
-
-`Android` &nbsp; `Kotlin` &nbsp; `Jetpack Compose` &nbsp; `Coroutines` &nbsp; `Mobile architecture` &nbsp; `Developer tooling`
-
-<br />
-
----
-
 <p>
-  <a href="https://www.linkedin.com/in/mustafa-kuloglu/">LinkedIn ↗</a> &nbsp;&nbsp;
-  <a href="https://medium.com/@mustafakuloglu">Medium ↗</a> &nbsp;&nbsp;
-  <a href="https://stackoverflow.com/users/6183507/mustafa-kulo%c4%9flu">Stack Overflow ↗</a> &nbsp;&nbsp;
-  <a href="https://x.com/pukanie">X ↗</a> &nbsp;&nbsp;
-  <a href="https://www.reddit.com/user/mkuloglu">Reddit ↗</a>
+  <a href="https://www.linkedin.com/in/mustafa-kuloglu/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://medium.com/@mustafakuloglu"><img src="https://img.shields.io/badge/Medium-444444?style=flat-square&logo=medium&logoColor=white" alt="Medium" /></a>
+  <a href="https://stackoverflow.com/users/6183507/mustafa-kulo%c4%9flu"><img src="https://img.shields.io/badge/Stack_Overflow-F58025?style=flat-square&logo=stackoverflow&logoColor=white" alt="Stack Overflow" /></a>
+  <a href="https://x.com/pukanie"><img src="https://img.shields.io/badge/X-444444?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
+  <a href="https://www.reddit.com/user/mkuloglu"><img src="https://img.shields.io/badge/Reddit-FF4500?style=flat-square&logo=reddit&logoColor=white" alt="Reddit" /></a>
 </p>
+
+### Senior Android Developer at Tools for Humanity
+
+Munich, Germany
+
+I work on Android architecture, product reliability, and developer tooling. Most of my production work lives in private enterprise codebases.
+
+**Practice**
+
+Kotlin · Jetpack Compose · Coroutines · Mobile architecture · Developer tooling
